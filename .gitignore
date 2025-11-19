@@ -1,0 +1,67 @@
+# Python
+##################################
+
+# Compiled Python files
+__pycache__/
+*.pyc
+*.$py.class
+
+# Distribution / packaging
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+.installed.cfg
+MANIFEST
+
+# Environments
+# Virtual environments (venv, poetry, conda)
+# ป้องกันไม่ให้ commit virtual environments เข้าไปใน Git
+venv/
+.venv/
+env/
+.env/
+.idea/ # สำหรับ PyCharm และ IDE อื่นๆ
+
+# Logs and Debug
+*.log
+*.sqlite3
+
+# Test / Debug
+.coverage
+.pytest_cache/
+
+# Data and Machine Learning Artifacts
+##################################
+
+# Data files (usually large and should be ignored)
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.jsonl
+
+# Machine Learning Models / Artifacts
+# ไฟล์โมเดลที่ผ่านการเทรนแล้ว
+*.pkl
+*.pickle
+*.h5
+*.hd5
+*.joblib
+*.npy
+*.npz
+*.pt # PyTorch
+*.pth # PyTorch
+
+# Big Data formats
+*.parquet
+*.feather
+*.orc
+
+# Jupyter Notebooks and Checkpoints
+.ipynb_checkpoints/
+
+
+# Ignore all files in the logs directory
+logs/

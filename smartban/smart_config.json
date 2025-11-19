@@ -1,0 +1,38 @@
+{
+  "ml_score": {
+    "high": 0.98,
+    "mid": 0.95,
+    "low": 0.90
+  },
+  "ti_score": {
+    "BOTH": 3.0,
+    "ABUSE": 2.0,
+    "TOR": 2.0,
+    "NONE": 0
+  },
+  "attack_score": {
+    "critical": 1.5,
+    "medium": 1.0
+  },
+  "frequency": {
+    "mid": 20,
+    "high": 100
+  },
+  "threshold": {
+    "ban": 6.0,
+    "limit": 4.0,
+    "monitor": 3.0
+  },
+  "score_decay_per_day": 0.5,
+  "actions": {
+    "ban": {
+      "ban_days": 30
+    },
+    "limit": {
+      "ban_hours": 24
+    },
+    "monitor": {
+      "ban_hours": 0
+    }
+  }
+}
